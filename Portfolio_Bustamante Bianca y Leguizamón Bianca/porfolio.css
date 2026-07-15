@@ -1,0 +1,205 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.navegador{
+    display: flex;
+    align-items: center;
+    background-color:rgb(230, 158, 175);
+    color:aliceblue;
+    padding: 8px;
+    justify-content: space-between;
+}   
+
+.navegador h2{
+    font-family:'Beathcond';
+    font-size: 40px;
+    text-align:left ;
+    margin-left: 30px;
+}
+
+.menu a{
+    margin-left: 30px;
+    text-decoration: none;
+    color:aliceblue;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.menu a:hover{
+    color: black
+}
+
+body{
+    background-color: pink
+}
+
+
+#inicio{
+    font-size: 20px;  
+    display: flex; 
+    text-align: left;
+    justify-content: space-around; 
+    padding: 50px; 
+}
+
+.pie-de-pagina{
+    text-align: end;
+    text-align: center;
+}
+.texto{
+    width: 50%;
+}
+
+#inicio h1{
+    font-size: 65px;
+}
+
+#inicio p{
+    font-size: 25px;
+    text-align: left;
+    padding: 0;  
+}
+
+.perfil{
+    text-align: center;
+}
+
+.perfil img{
+    width: 400px;
+    height: auto;
+    border-radius: 40%;
+}
+
+.perfil a{
+    display: inline-block;    
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(230, 158, 175);
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.perfil a:hover{
+    background-color: white;
+    color: rgb(230, 158, 175);
+}
+
+#sobremi{
+    font-size: 20px ;
+    margin-left: 10px;
+}
+
+.proyectos{
+    text-align: center;
+}
+
+.proyecto{
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.proyecto img,
+.proyecto video{
+    width: 300px;
+    height: 300px;
+    display: block;
+    border-radius: 10px; /* Opcional */
+}
+
+.descripcion{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 300px;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    border-radius: 10px; 
+
+    font-size: 22px;   
+    font-weight:100
+
+}
+
+.proyecto:hover .descripcion{
+    opacity: 1;
+    pointer-events: none; 
+}
+
+#intro p{
+    text-align: center;
+}
+
+#intro h1{
+    font-size: 50px;
+}
+
+#intro p{
+    font-size: 20px;
+}
+
+#info{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.mail{
+    display: inline-block;    
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(230, 158, 175);
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.telefono{
+    display: inline-block;    
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(230, 158, 175);
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.instagram{
+    display: inline-block;    
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(230, 158, 175);
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.mail,
+.telefono,
+.instagram{
+    width: 250px;
+}
